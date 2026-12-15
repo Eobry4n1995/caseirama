@@ -42,6 +42,7 @@ h1{font-size:42px;line-height:1.05;margin:12px 0 0;font-weight:700;letter-spacin
 
 main{margin-top:-64px;position:relative;z-index:2;padding-bottom:28px}
 .confia{background:var(--card);border-radius:26px;box-shadow:var(--sh);padding:18px 14px 14px;border:1px solid var(--line)}
+.lead{margin:0 0 10px;text-align:center;font:600 15px Fredoka,Nunito,sans-serif;color:var(--mut)}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center}
 .stat{padding:2px 6px}
 .stat+.stat{border-left:1px solid var(--line)}
@@ -130,9 +131,10 @@ footer b{color:var(--ink)}
 </header>
 
 <main class="wrap">
- <section class="confia" aria-label="Os achadinhos no Mercado Livre">
-  <div class="stats" id="stats"><!--stats--><div class="stat"><b>+1,2<small> milhão</small></b><span>vendas no Mercado Livre</span></div><div class="stat"><b>4,8<small> ★</small></b><span>nota média</span></div><div class="stat"><b>41</b><span>achadinhos</span></div><!--/stats--></div>
-  <p class="fonte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Vendas e notas que o próprio Mercado Livre mostra em cada produto, lidas em 15/12/2026.</span></p>
+ <section class="confia" aria-label="Os achadinhos indicados no Mercado Livre">
+  <p class="lead">Os achadinhos indicados já somam</p>
+  <div class="stats" id="stats"><!--stats--><div class="stat"><b>+1,2<small> milhão</small></b><span>vendas dos produtos no Mercado Livre</span></div><div class="stat"><b>4,8<small> ★</small></b><span>nota média dos produtos</span></div><div class="stat"><b>41</b><span>achadinhos indicados</span></div><!--/stats--></div>
+  <p class="fonte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Números de cada produto indicado, como o Mercado Livre mostra no anúncio, lidos em 15/12/2026. Não são vendas da Caseirama.</span></p>
  </section>
 
  <form class="busca" role="search" id="f">

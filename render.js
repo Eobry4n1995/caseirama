@@ -71,9 +71,9 @@ function destaque(r,h){
 }
 function confianca(itens){
   const z=resumo(itens),s=somaTxt(z.soma);
-  return `<div class="stat"><b>${s.num}<small> ${s.uni}</small></b><span>vendas no Mercado Livre</span></div>`+
-    (z.media?`<div class="stat"><b>${virg(z.media)}<small> ★</small></b><span>nota média</span></div>`:'')+
-    `<div class="stat"><b>${z.total}</b><span>achadinhos</span></div>`;
+  return `<div class="stat"><b>${s.num}<small> ${s.uni}</small></b><span>vendas dos produtos no Mercado Livre</span></div>`+
+    (z.media?`<div class="stat"><b>${virg(z.media)}<small> ★</small></b><span>nota média dos produtos</span></div>`:'')+
+    `<div class="stat"><b>${z.total}</b><span>achadinhos indicados</span></div>`;
 }
 const api={esc,num,hoje,limpar,ordenar,resumo,item,destaque,confianca};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else g.Caseirama=api;
