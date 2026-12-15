@@ -7,6 +7,7 @@ const itens=C.limpar(JSON.parse(fs.readFileSync(path.join(raiz,'links.json'),'ut
 const h=C.hoje();
 const f=path.join(raiz,'index.html');
 let s=fs.readFileSync(f,'utf8');
+s=s.replace(/<!--stats-->[\s\S]*?<!--\/stats-->/,`<!--stats-->${C.confianca(itens)}<!--/stats-->`);
 s=s.replace(/<!--destaque-->[\s\S]*?<!--\/destaque-->/,`<!--destaque-->${C.destaque(itens[0],h)}<!--/destaque-->`);
 s=s.replace(/<!--lista-->[\s\S]*?<!--\/lista-->/,`<!--lista-->\n${itens.map(r=>C.item(r,h)).join('\n')}\n<!--/lista-->`);
 fs.writeFileSync(f,s);
